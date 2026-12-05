@@ -1,0 +1,16 @@
+{
+    "name": "FoundationsOfWar.Runtime",
+    "rootNamespace": "FoundationsOfWar",
+    "references": [
+        "Unity.Entities",
+        "Unity.Transforms",
+        "Unity.Burst",
+        "Unity.Collections",
+        "Unity.Mathematics"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "autoReferenced": true,
+    "noEngineReferences": false
+}
